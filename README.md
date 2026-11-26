@@ -3,24 +3,30 @@
 
 ## 👨‍💻 About Me
 
-I'm an aspiring Java Backend Developer.
+I'm an aspiring QA Engineer.
 
-I'm learning backend development and building
-projects using Java, Spring Boot and PostgreSQL.
+I'm learning QA Engineering and building
+projects using SQL, DevTools and PostgreSQL.
 
-- 🌱 Currently learning Java Backend Development
-- 💻 Interested in REST APIs and backend architecture
-- 🎯 Goal: Become a professional Java Backend Developer
+- 🌱 Currently learning QA Engineering
+- 💻 Interested in Manual Testing
+- 🎯 Goal: Become a professional QA Engineer
 - 📍 Based in Kazakhstan
 
 ## 🛠 Tech Stack
 
-### Backend
-- Java
-- Spring Boot
-- Spring Data JPA
-- Spring Security
-- Hibernate
+### Testing
+- Manual Testing
+- Functional Testing
+- Regression Testing
+- Smoke Testing
+- Exploratory Testing
+- UI Testing
+- API Testing
+- Test Case Design
+- Test Documentation
+- Bug Reporting
+- SDLC / STLC
 
 ### Databases
 - PostgreSQL
@@ -29,23 +35,8 @@ projects using Java, Spring Boot and PostgreSQL.
 ### Tools
 - Git & GitHub
 - Maven
-- Docker
 - IntelliJ IDEA
 - Postman
-
-### Testing
-- JUnit 5
-- Mockito
-
-**Stack:** Java, Spring Boot, Spring Data JPA
-
-## 📚 Currently Learning
-
-- Java Core
-- Algorithms & Data Structures
-- SQL and PostgreSQL
-- Spring Framework
-- Backend Testing
 
 ## 📫 Contact
 
